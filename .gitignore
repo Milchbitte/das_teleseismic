@@ -1,0 +1,7 @@
+*.h5
+*.npy
+*.npz
+*.mseed
+data/
+.ipynb_checkpoints/
+__pycache__/
