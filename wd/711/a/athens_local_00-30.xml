@@ -1,0 +1,4184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<q:quakeml xmlns="http://quakeml.org/xmlns/bed/1.2" xmlns:anss="http://anss.org/xmlns/event/0.1" xmlns:catalog="http://anss.org/xmlns/catalog/0.1" xmlns:q="http://quakeml.org/xmlns/quakeml/1.2">
+  <eventParameters publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?starttime=2025-05-16T000000.000000&amp;endtime=2025-07-01T000000.000000&amp;minmagnitude=1.0&amp;latitude=37.9838&amp;longitude=23.7275&amp;maxradius=30.0">
+    <creationInfo>
+      <creationTime>2026-11-20T08:31:23.000000Z</creationTime>
+    </creationInfo>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q9rz&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q9rz">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q9rz/us/1757018402040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q9rz/us/1757018402040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>17 km NW of Piranshahr, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-04T20:40:02.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q9rz/us/1757018402040" catalog:datasource="us" catalog:dataid="us7000q9rz" catalog:eventsource="us" catalog:eventid="7000q9rz">
+        <time>
+          <value>2025-06-30T16:14:49.834000Z</value>
+        </time>
+        <latitude>
+          <value>36.8209</value>
+        </latitude>
+        <longitude>
+          <value>45.0167</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1966.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>25</usedPhaseCount>
+          <usedStationCount>23</usedStationCount>
+          <standardError>0.68</standardError>
+          <azimuthalGap>72.0</azimuthalGap>
+          <minimumDistance>0.224</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:02.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7190.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q9rz/us/1757018402040#magnitude" catalog:datasource="us" catalog:dataid="us7000q9rz" catalog:eventsource="us" catalog:eventid="7000q9rz">
+        <mag>
+          <value>4.0</value>
+          <uncertainty>0.13</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q9rz/us/1757018402040</originID>
+        <stationCount>16</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:02.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q9ju&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q9ju">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q9ju/us/1757018402040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q9ju/us/1757018402040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>25 km NNE of Trunovskoye, Russia</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-04T20:40:02.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q9ju/us/1757018402040" catalog:datasource="us" catalog:dataid="us7000q9ju" catalog:eventsource="us" catalog:eventid="7000q9ju">
+        <time>
+          <value>2025-06-29T14:19:38.944000Z</value>
+        </time>
+        <latitude>
+          <value>45.6845</value>
+        </latitude>
+        <longitude>
+          <value>42.2956</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1914.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>41</usedPhaseCount>
+          <usedStationCount>41</usedStationCount>
+          <standardError>0.78</standardError>
+          <azimuthalGap>55.0</azimuthalGap>
+          <minimumDistance>2.675</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:02.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7570.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q9ju/us/1757018402040#magnitude" catalog:datasource="us" catalog:dataid="us7000q9ju" catalog:eventsource="us" catalog:eventid="7000q9ju">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.085</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q9ju/us/1757018402040</originID>
+        <stationCount>39</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:02.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q9he&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q9he">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q9he/us/1757018401040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q9he/us/1757018401040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>62 km W of Kíssamos, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-04T20:40:01.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q9he/us/1757018401040" catalog:datasource="us" catalog:dataid="us7000q9he" catalog:eventsource="us" catalog:eventid="7000q9he">
+        <time>
+          <value>2025-06-29T06:59:32.637000Z</value>
+        </time>
+        <latitude>
+          <value>35.4405</value>
+        </latitude>
+        <longitude>
+          <value>22.9721</value>
+        </longitude>
+        <depth>
+          <value>59444.0</value>
+          <uncertainty>8752.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>35</usedPhaseCount>
+          <usedStationCount>35</usedStationCount>
+          <standardError>1.17</standardError>
+          <azimuthalGap>184.0</azimuthalGap>
+          <minimumDistance>1.93</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:01.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4400.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q9he/us/1757018401040#magnitude" catalog:datasource="us" catalog:dataid="us7000q9he" catalog:eventsource="us" catalog:eventid="7000q9he">
+        <mag>
+          <value>4.0</value>
+          <uncertainty>0.102</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q9he/us/1757018401040</originID>
+        <stationCount>26</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:01.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q9fv&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q9fv">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q9fv/us/1757018401040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q9fv/us/1757018401040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>56 km E of Karpathos, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-04T20:40:01.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q9fv/us/1757018401040" catalog:datasource="us" catalog:dataid="us7000q9fv" catalog:eventsource="us" catalog:eventid="7000q9fv">
+        <time>
+          <value>2025-06-29T01:37:43.240000Z</value>
+        </time>
+        <latitude>
+          <value>35.4465</value>
+        </latitude>
+        <longitude>
+          <value>27.8337</value>
+        </longitude>
+        <depth>
+          <value>54403.0</value>
+          <uncertainty>7220.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>34</usedPhaseCount>
+          <usedStationCount>32</usedStationCount>
+          <standardError>0.68</standardError>
+          <azimuthalGap>121.0</azimuthalGap>
+          <minimumDistance>0.557</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:01.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5240.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q9fv/us/1757018401040#magnitude" catalog:datasource="us" catalog:dataid="us7000q9fv" catalog:eventsource="us" catalog:eventid="7000q9fv">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.094</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q9fv/us/1757018401040</originID>
+        <stationCount>35</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:01.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q91z&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q91z">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q91z/us/1757018400040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q91z/us/1757018400040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>7 km WNW of Vorë, Albania</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-04T20:40:00.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q91z/us/1757018400040" catalog:datasource="us" catalog:dataid="us7000q91z" catalog:eventsource="us" catalog:eventid="7000q91z">
+        <time>
+          <value>2025-06-27T06:59:49.453000Z</value>
+        </time>
+        <latitude>
+          <value>41.4264</value>
+        </latitude>
+        <longitude>
+          <value>19.5807</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1896.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>50</usedPhaseCount>
+          <usedStationCount>49</usedStationCount>
+          <standardError>1.24</standardError>
+          <azimuthalGap>56.0</azimuthalGap>
+          <minimumDistance>0.227</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:00.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4510.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q91z/us/1757018400040#magnitude" catalog:datasource="us" catalog:dataid="us7000q91z" catalog:eventsource="us" catalog:eventid="7000q91z">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.101</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q91z/us/1757018400040</originID>
+        <stationCount>28</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:40:00.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q8nx&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q8nx">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q8nx/us/1757018398040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q8nx/us/1757018398040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>1 km SW of Aígio, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-04T20:39:58.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8nx/us/1757018398040" catalog:datasource="us" catalog:dataid="us7000q8nx" catalog:eventsource="us" catalog:eventid="7000q8nx">
+        <time>
+          <value>2025-06-25T13:13:56.984000Z</value>
+        </time>
+        <latitude>
+          <value>38.2378</value>
+        </latitude>
+        <longitude>
+          <value>22.0706</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1885.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>32</usedPhaseCount>
+          <usedStationCount>30</usedStationCount>
+          <standardError>0.41</standardError>
+          <azimuthalGap>115.0</azimuthalGap>
+          <minimumDistance>0.809</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:39:58.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>3650.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8nx/us/1757018398040#magnitude" catalog:datasource="us" catalog:dataid="us7000q8nx" catalog:eventsource="us" catalog:eventid="7000q8nx">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.154</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q8nx/us/1757018398040</originID>
+        <stationCount>12</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-04T20:39:58.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q8hj&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q8hj">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q8hj/us/1756848223040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q8hj/us/1756848223040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>32 km E of Qarnābād, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:43.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8hj/us/1756848223040" catalog:datasource="us" catalog:dataid="us7000q8hj" catalog:eventsource="us" catalog:eventid="7000q8hj">
+        <time>
+          <value>2025-06-24T17:38:27.649000Z</value>
+        </time>
+        <latitude>
+          <value>36.8328</value>
+        </latitude>
+        <longitude>
+          <value>54.9529</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1881.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>131</usedPhaseCount>
+          <usedStationCount>130</usedStationCount>
+          <standardError>0.82</standardError>
+          <azimuthalGap>86.0</azimuthalGap>
+          <minimumDistance>5.168</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:43.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7990.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8hj/us/1756848223040#magnitude" catalog:datasource="us" catalog:dataid="us7000q8hj" catalog:eventsource="us" catalog:eventid="7000q8hj">
+        <mag>
+          <value>4.5</value>
+          <uncertainty>0.056</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q8hj/us/1756848223040</originID>
+        <stationCount>94</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:43.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q8ed&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q8ed">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ed/us/1756848223040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ed/us/1756848223040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>3 km NE of Grębocice, Poland</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:43.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8ed/us/1756848223040" catalog:datasource="us" catalog:dataid="us7000q8ed" catalog:eventsource="us" catalog:eventid="7000q8ed">
+        <time>
+          <value>2025-06-24T10:46:36.058000Z</value>
+        </time>
+        <latitude>
+          <value>51.6214</value>
+        </latitude>
+        <longitude>
+          <value>16.1991</value>
+        </longitude>
+        <depth>
+          <value>5000.0</value>
+          <uncertainty>1917.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>49</usedPhaseCount>
+          <usedStationCount>48</usedStationCount>
+          <standardError>0.56</standardError>
+          <azimuthalGap>27.0</azimuthalGap>
+          <minimumDistance>1.275</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:43.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4740.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8ed/us/1756848223040#magnitude" catalog:datasource="us" catalog:dataid="us7000q8ed" catalog:eventsource="us" catalog:eventid="7000q8ed">
+        <mag>
+          <value>4.2</value>
+          <uncertainty>0.152</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ed/us/1756848223040</originID>
+        <stationCount>12</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:43.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000qawi&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000qawi">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000qawi/us/1756848227040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000qawi/us/1756848227040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>100 km WSW of Katastárion, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:47.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000qawi/us/1756848227040" catalog:datasource="us" catalog:dataid="us7000qawi" catalog:eventsource="us" catalog:eventid="7000qawi">
+        <time>
+          <value>2025-06-24T08:48:25.091000Z</value>
+        </time>
+        <latitude>
+          <value>37.404</value>
+        </latitude>
+        <longitude>
+          <value>19.7513</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1942.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>29</usedPhaseCount>
+          <usedStationCount>29</usedStationCount>
+          <standardError>1.1</standardError>
+          <azimuthalGap>143.0</azimuthalGap>
+          <minimumDistance>1.748</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:47.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6180.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000qawi/us/1756848227040#magnitude" catalog:datasource="us" catalog:dataid="us7000qawi" catalog:eventsource="us" catalog:eventid="7000qawi">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.188</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000qawi/us/1756848227040</originID>
+        <stationCount>8</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:47.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q8ck&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q8ck">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ck/us/1756848222040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ck/us/1756848222040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>44 km SE of Palekastro, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8ck/us/1756848222040" catalog:datasource="us" catalog:dataid="us7000q8ck" catalog:eventsource="us" catalog:eventid="7000q8ck">
+        <time>
+          <value>2025-06-24T04:12:46.613000Z</value>
+        </time>
+        <latitude>
+          <value>34.9271</value>
+        </latitude>
+        <longitude>
+          <value>26.6098</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1902.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>52</usedPhaseCount>
+          <usedStationCount>51</usedStationCount>
+          <standardError>0.91</standardError>
+          <azimuthalGap>154.0</azimuthalGap>
+          <minimumDistance>0.766</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6250.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8ck/us/1756848222040#magnitude" catalog:datasource="us" catalog:dataid="us7000q8ck" catalog:eventsource="us" catalog:eventid="7000q8ck">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.077</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ck/us/1756848222040</originID>
+        <stationCount>48</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q8ci&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q8ci">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ci/us/1756848222040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ci/us/1756848222040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>4 km NE of Saimbeyli, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8ci/us/1756848222040" catalog:datasource="us" catalog:dataid="us7000q8ci" catalog:eventsource="us" catalog:eventid="7000q8ci">
+        <time>
+          <value>2025-06-24T04:09:40.580000Z</value>
+        </time>
+        <latitude>
+          <value>38.0117</value>
+        </latitude>
+        <longitude>
+          <value>36.1273</value>
+        </longitude>
+        <depth>
+          <value>7925.0</value>
+          <uncertainty>4633.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>70</usedPhaseCount>
+          <usedStationCount>67</usedStationCount>
+          <standardError>0.67</standardError>
+          <azimuthalGap>30.0</azimuthalGap>
+          <minimumDistance>0.456</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4030.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8ci/us/1756848222040#magnitude" catalog:datasource="us" catalog:dataid="us7000q8ci" catalog:eventsource="us" catalog:eventid="7000q8ci">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.069</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q8ci/us/1756848222040</originID>
+        <stationCount>20</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q8cd&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q8cd">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q8cd/us/1756848222040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q8cd/us/1756848222040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>74 km SW of Lixoúri, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8cd/us/1756848222040" catalog:datasource="us" catalog:dataid="us7000q8cd" catalog:eventsource="us" catalog:eventid="7000q8cd">
+        <time>
+          <value>2025-06-24T03:51:39.202000Z</value>
+        </time>
+        <latitude>
+          <value>37.665</value>
+        </latitude>
+        <longitude>
+          <value>19.9335</value>
+        </longitude>
+        <depth>
+          <value>25569.0</value>
+          <uncertainty>5208.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>22</usedPhaseCount>
+          <usedStationCount>22</usedStationCount>
+          <standardError>0.93</standardError>
+          <azimuthalGap>142.0</azimuthalGap>
+          <minimumDistance>1.658</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6890.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8cd/us/1756848222040#magnitude" catalog:datasource="us" catalog:dataid="us7000q8cd" catalog:eventsource="us" catalog:eventid="7000q8cd">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.158</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q8cd/us/1756848222040</originID>
+        <stationCount>11</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q8c1&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q8c1">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q8c1/us/1756848222040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q8c1/us/1756848222040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>8 km N of Shijak, Albania</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8c1/us/1756848222040" catalog:datasource="us" catalog:dataid="us7000q8c1" catalog:eventsource="us" catalog:eventid="7000q8c1">
+        <time>
+          <value>2025-06-24T03:04:54.278000Z</value>
+        </time>
+        <latitude>
+          <value>41.4194</value>
+        </latitude>
+        <longitude>
+          <value>19.5601</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1888.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>54</usedPhaseCount>
+          <usedStationCount>51</usedStationCount>
+          <standardError>0.9</standardError>
+          <azimuthalGap>56.0</azimuthalGap>
+          <minimumDistance>0.239</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>2470.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q8c1/us/1756848222040#magnitude" catalog:datasource="us" catalog:dataid="us7000q8c1" catalog:eventsource="us" catalog:eventid="7000q8c1">
+        <mag>
+          <value>4.2</value>
+          <uncertainty>0.094</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q8c1/us/1756848222040</originID>
+        <stationCount>32</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:42.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlxy&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlxy">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlxy/us/1756848221040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlxy/us/1756848221040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>47 km SSE of Ayia Napa, Cyprus</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:41.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlxy/us/1756848221040" catalog:datasource="us" catalog:dataid="us6000qlxy" catalog:eventsource="us" catalog:eventid="6000qlxy">
+        <time>
+          <value>2025-06-23T12:37:42.678000Z</value>
+        </time>
+        <latitude>
+          <value>34.5711</value>
+        </latitude>
+        <longitude>
+          <value>34.1328</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1857.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>80</usedPhaseCount>
+          <usedStationCount>79</usedStationCount>
+          <standardError>0.81</standardError>
+          <azimuthalGap>64.0</azimuthalGap>
+          <minimumDistance>0.766</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:41.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>3380.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlxy/us/1756848221040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlxy" catalog:eventsource="us" catalog:eventid="6000qlxy">
+        <mag>
+          <value>4.8</value>
+          <uncertainty>0.042</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlxy/us/1756848221040</originID>
+        <stationCount>175</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:41.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlqm&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlqm">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlqm/us/1756848220040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlqm/us/1756848220040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>81 km NNE of Bandar Abbas, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlqm/us/1756848220040" catalog:datasource="us" catalog:dataid="us6000qlqm" catalog:eventsource="us" catalog:eventid="6000qlqm">
+        <time>
+          <value>2025-06-22T04:53:37.367000Z</value>
+        </time>
+        <latitude>
+          <value>27.8174</value>
+        </latitude>
+        <longitude>
+          <value>56.7028</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1890.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>55</usedPhaseCount>
+          <usedStationCount>55</usedStationCount>
+          <standardError>0.62</standardError>
+          <azimuthalGap>76.0</azimuthalGap>
+          <minimumDistance>2.895</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>9300.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlqm/us/1756848220040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlqm" catalog:eventsource="us" catalog:eventid="6000qlqm">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.079</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlqm/us/1756848220040</originID>
+        <stationCount>46</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlpa&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlpa">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlpa/us/1756848220040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlpa/us/1756848220040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>123 km WNW of Pólis, Cyprus</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlpa/us/1756848220040" catalog:datasource="us" catalog:dataid="us6000qlpa" catalog:eventsource="us" catalog:eventid="6000qlpa">
+        <time>
+          <value>2025-06-21T23:00:24.579000Z</value>
+        </time>
+        <latitude>
+          <value>35.4034</value>
+        </latitude>
+        <longitude>
+          <value>31.1401</value>
+        </longitude>
+        <depth>
+          <value>49243.0</value>
+          <uncertainty>9943.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>31</usedPhaseCount>
+          <usedStationCount>29</usedStationCount>
+          <standardError>1.38</standardError>
+          <azimuthalGap>170.0</azimuthalGap>
+          <minimumDistance>1.497</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6680.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlpa/us/1756848220040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlpa" catalog:eventsource="us" catalog:eventid="6000qlpa">
+        <mag>
+          <value>4.0</value>
+          <uncertainty>0.129</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlpa/us/1756848220040</originID>
+        <stationCount>16</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlmp&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlmp">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlmp/us/1756848220040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlmp/us/1756848220040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>30 km SW of Lixoúri, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlmp/us/1756848220040" catalog:datasource="us" catalog:dataid="us6000qlmp" catalog:eventsource="us" catalog:eventid="6000qlmp">
+        <time>
+          <value>2025-06-21T14:56:54.891000Z</value>
+        </time>
+        <latitude>
+          <value>38.0069</value>
+        </latitude>
+        <longitude>
+          <value>20.1919</value>
+        </longitude>
+        <depth>
+          <value>51068.0</value>
+          <uncertainty>11571.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>26</usedPhaseCount>
+          <usedStationCount>24</usedStationCount>
+          <standardError>0.88</standardError>
+          <azimuthalGap>125.0</azimuthalGap>
+          <minimumDistance>1.606</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6340.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlmp/us/1756848220040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlmp" catalog:eventsource="us" catalog:eventid="6000qlmp">
+        <mag>
+          <value>4.2</value>
+          <uncertainty>0.176</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlmp/us/1756848220040</originID>
+        <stationCount>11</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlmf&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlmf">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlmf/us/1756848220040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlmf/us/1756848220040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>39 km SSW of Lixoúri, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlmf/us/1756848220040" catalog:datasource="us" catalog:dataid="us6000qlmf" catalog:eventsource="us" catalog:eventid="6000qlmf">
+        <time>
+          <value>2025-06-21T13:25:52.156000Z</value>
+        </time>
+        <latitude>
+          <value>37.8993</value>
+        </latitude>
+        <longitude>
+          <value>20.1997</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1818.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>46</usedPhaseCount>
+          <usedStationCount>45</usedStationCount>
+          <standardError>1.0</standardError>
+          <azimuthalGap>47.0</azimuthalGap>
+          <minimumDistance>1.549</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4550.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlmf/us/1756848220040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlmf" catalog:eventsource="us" catalog:eventid="6000qlmf">
+        <mag>
+          <value>4.6</value>
+          <uncertainty>0.086</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlmf/us/1756848220040</originID>
+        <stationCount>13</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:40.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlhj&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlhj">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlhj/us/1756848216040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlhj/us/1756848216040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>38 km WSW of Semnan, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:36.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlhj/us/1756848216040" catalog:datasource="us" catalog:dataid="us6000qlhj" catalog:eventsource="us" catalog:eventid="6000qlhj">
+        <time>
+          <value>2025-06-20T17:49:14.620000Z</value>
+        </time>
+        <latitude>
+          <value>35.3963</value>
+        </latitude>
+        <longitude>
+          <value>53.0254</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1766.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>161</usedPhaseCount>
+          <usedStationCount>161</usedStationCount>
+          <standardError>0.63</standardError>
+          <azimuthalGap>43.0</azimuthalGap>
+          <minimumDistance>4.81</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:36.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7850.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlhj/us/1756848216040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlhj" catalog:eventsource="us" catalog:eventid="6000qlhj">
+        <mag>
+          <value>4.9</value>
+          <uncertainty>0.08</uncertainty>
+        </mag>
+        <type>mww</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlhj/us/1756848216040</originID>
+        <stationCount>15</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:36.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlfq&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlfq">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlfq/us/1756848219040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlfq/us/1756848219040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>19 km SSW of Amorgós, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlfq/us/1756848219040" catalog:datasource="us" catalog:dataid="us6000qlfq" catalog:eventsource="us" catalog:eventid="6000qlfq">
+        <time>
+          <value>2025-06-20T16:18:55.073000Z</value>
+        </time>
+        <latitude>
+          <value>36.6846</value>
+        </latitude>
+        <longitude>
+          <value>25.7839</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1835.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>71</usedPhaseCount>
+          <usedStationCount>69</usedStationCount>
+          <standardError>0.98</standardError>
+          <azimuthalGap>50.0</azimuthalGap>
+          <minimumDistance>1.591</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5280.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlfq/us/1756848219040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlfq" catalog:eventsource="us" catalog:eventid="6000qlfq">
+        <mag>
+          <value>4.6</value>
+          <uncertainty>0.062</uncertainty>
+        </mag>
+        <type>mww</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlfq/us/1756848219040</originID>
+        <stationCount>25</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlf9&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlf9">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlf9/us/1756848219040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlf9/us/1756848219040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>49 km SW of Palaióchora, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlf9/us/1756848219040" catalog:datasource="us" catalog:dataid="us6000qlf9" catalog:eventsource="us" catalog:eventid="6000qlf9">
+        <time>
+          <value>2025-06-20T13:53:41.660000Z</value>
+        </time>
+        <latitude>
+          <value>34.8716</value>
+        </latitude>
+        <longitude>
+          <value>23.3565</value>
+        </longitude>
+        <depth>
+          <value>44531.0</value>
+          <uncertainty>7226.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>75</usedPhaseCount>
+          <usedStationCount>75</usedStationCount>
+          <standardError>0.79</standardError>
+          <azimuthalGap>83.0</azimuthalGap>
+          <minimumDistance>2.578</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7800.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlf9/us/1756848219040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlf9" catalog:eventsource="us" catalog:eventid="6000qlf9">
+        <mag>
+          <value>4.9</value>
+          <uncertainty>0.04</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlf9/us/1756848219040</originID>
+        <stationCount>200</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qldi&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qldi">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qldi/us/1756848219040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qldi/us/1756848219040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>73 km SW of Lixoúri, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qldi/us/1756848219040" catalog:datasource="us" catalog:dataid="us6000qldi" catalog:eventsource="us" catalog:eventid="6000qldi">
+        <time>
+          <value>2025-06-20T03:59:56.091000Z</value>
+        </time>
+        <latitude>
+          <value>37.7173</value>
+        </latitude>
+        <longitude>
+          <value>19.8743</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1496.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>54</usedPhaseCount>
+          <usedStationCount>54</usedStationCount>
+          <standardError>1.06</standardError>
+          <azimuthalGap>140.0</azimuthalGap>
+          <minimumDistance>1.718</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5910.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qldi/us/1756848219040#magnitude" catalog:datasource="us" catalog:dataid="us6000qldi" catalog:eventsource="us" catalog:eventid="6000qldi">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.102</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qldi/us/1756848219040</originID>
+        <stationCount>27</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:39.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlbg&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlbg">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlbg/us/1756848218040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlbg/us/1756848218040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>37 km N of Kāshmar, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:38.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlbg/us/1756848218040" catalog:datasource="us" catalog:dataid="us6000qlbg" catalog:eventsource="us" catalog:eventid="6000qlbg">
+        <time>
+          <value>2025-06-19T19:33:17.906000Z</value>
+        </time>
+        <latitude>
+          <value>35.5794</value>
+        </latitude>
+        <longitude>
+          <value>58.4298</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1935.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>39</usedPhaseCount>
+          <usedStationCount>39</usedStationCount>
+          <standardError>0.57</standardError>
+          <azimuthalGap>174.0</azimuthalGap>
+          <minimumDistance>8.613</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:38.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>8340.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlbg/us/1756848218040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlbg" catalog:eventsource="us" catalog:eventid="6000qlbg">
+        <mag>
+          <value>4.2</value>
+          <uncertainty>0.085</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlbg/us/1756848218040</originID>
+        <stationCount>39</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:38.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000qa85&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000qa85">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000qa85/us/1756848225040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000qa85/us/1756848225040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>82 km NNW of Mīnāb, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-09-02T21:23:45.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000qa85/us/1756848225040" catalog:datasource="us" catalog:dataid="us7000qa85" catalog:eventsource="us" catalog:eventid="7000qa85">
+        <time>
+          <value>2025-06-19T08:13:08.753000Z</value>
+        </time>
+        <latitude>
+          <value>27.8589</value>
+        </latitude>
+        <longitude>
+          <value>56.9111</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1884.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>37</usedPhaseCount>
+          <usedStationCount>37</usedStationCount>
+          <standardError>0.79</standardError>
+          <azimuthalGap>142.0</azimuthalGap>
+          <minimumDistance>2.97</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:45.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>11600.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000qa85/us/1756848225040#magnitude" catalog:datasource="us" catalog:dataid="us7000qa85" catalog:eventsource="us" catalog:eventid="7000qa85">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.101</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000qa85/us/1756848225040</originID>
+        <stationCount>27</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-09-02T21:23:45.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qktu&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qktu">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qktu/us/1755894363040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qktu/us/1755894363040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>2 km WNW of Kastrí, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-22T20:26:03.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qktu/us/1755894363040" catalog:datasource="us" catalog:dataid="us6000qktu" catalog:eventsource="us" catalog:eventid="6000qktu">
+        <time>
+          <value>2025-06-17T15:38:28.722000Z</value>
+        </time>
+        <latitude>
+          <value>34.8438</value>
+        </latitude>
+        <longitude>
+          <value>24.0579</value>
+        </longitude>
+        <depth>
+          <value>45210.0</value>
+          <uncertainty>6872.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>131</usedPhaseCount>
+          <usedStationCount>125</usedStationCount>
+          <standardError>0.73</standardError>
+          <azimuthalGap>64.0</azimuthalGap>
+          <minimumDistance>2.636</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:03.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7050.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qktu/us/1755894363040#magnitude" catalog:datasource="us" catalog:dataid="us6000qktu" catalog:eventsource="us" catalog:eventid="6000qktu">
+        <mag>
+          <value>4.6</value>
+          <uncertainty>0.042</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qktu/us/1755894363040</originID>
+        <stationCount>167</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:03.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qkts&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qkts">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qkts/us/1755894363040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qkts/us/1755894363040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>35 km SE of Borāzjān, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-22T20:26:03.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qkts/us/1755894363040" catalog:datasource="us" catalog:dataid="us6000qkts" catalog:eventsource="us" catalog:eventid="6000qkts">
+        <time>
+          <value>2025-06-17T15:25:39.073000Z</value>
+        </time>
+        <latitude>
+          <value>29.051</value>
+        </latitude>
+        <longitude>
+          <value>51.4812</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1851.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>86</usedPhaseCount>
+          <usedStationCount>81</usedStationCount>
+          <standardError>0.49</standardError>
+          <azimuthalGap>74.0</azimuthalGap>
+          <minimumDistance>5.871</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:03.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>9010.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qkts/us/1755894363040#magnitude" catalog:datasource="us" catalog:dataid="us6000qkts" catalog:eventsource="us" catalog:eventid="6000qkts">
+        <mag>
+          <value>4.2</value>
+          <uncertainty>0.069</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qkts/us/1755894363040</originID>
+        <stationCount>63</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:03.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qkni&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qkni">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qkni/us/1755894362040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qkni/us/1755894362040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>24 km SSW of Pefkochóri, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-22T20:26:02.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qkni/us/1755894362040" catalog:datasource="us" catalog:dataid="us6000qkni" catalog:eventsource="us" catalog:eventid="6000qkni">
+        <time>
+          <value>2025-06-16T17:57:26.666000Z</value>
+        </time>
+        <latitude>
+          <value>39.7996</value>
+        </latitude>
+        <longitude>
+          <value>23.4607</value>
+        </longitude>
+        <depth>
+          <value>13226.0</value>
+          <uncertainty>4266.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>63</usedPhaseCount>
+          <usedStationCount>61</usedStationCount>
+          <standardError>0.69</standardError>
+          <azimuthalGap>61.0</azimuthalGap>
+          <minimumDistance>0.806</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:02.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4500.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qkni/us/1755894362040#magnitude" catalog:datasource="us" catalog:dataid="us6000qkni" catalog:eventsource="us" catalog:eventid="6000qkni">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.097</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qkni/us/1755894362040</originID>
+        <stationCount>30</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:02.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qkck&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qkck">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qkck/us/1755894361040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qkck/us/1755894361040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>8 km WSW of Hani, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-22T20:26:01.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qkck/us/1755894361040" catalog:datasource="us" catalog:dataid="us6000qkck" catalog:eventsource="us" catalog:eventid="6000qkck">
+        <time>
+          <value>2025-06-14T21:03:21.353000Z</value>
+        </time>
+        <latitude>
+          <value>38.3839</value>
+        </latitude>
+        <longitude>
+          <value>40.2941</value>
+        </longitude>
+        <depth>
+          <value>11981.0</value>
+          <uncertainty>5551.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>46</usedPhaseCount>
+          <usedStationCount>43</usedStationCount>
+          <standardError>0.75</standardError>
+          <azimuthalGap>78.0</azimuthalGap>
+          <minimumDistance>0.777</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:01.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>3580.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qkck/us/1755894361040#magnitude" catalog:datasource="us" catalog:dataid="us6000qkck" catalog:eventsource="us" catalog:eventid="6000qkck">
+        <mag>
+          <value>4.2</value>
+          <uncertainty>0.235</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qkck/us/1755894361040</originID>
+        <stationCount>5</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:01.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q945&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q945">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q945/us/1755894364040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q945/us/1755894364040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>114 km SSW of Bushehr, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-22T20:26:04.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q945/us/1755894364040" catalog:datasource="us" catalog:dataid="us7000q945" catalog:eventsource="us" catalog:eventid="7000q945">
+        <time>
+          <value>2025-06-13T18:50:14.017000Z</value>
+        </time>
+        <latitude>
+          <value>27.9898</value>
+        </latitude>
+        <longitude>
+          <value>50.4539</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>2004.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>14</usedPhaseCount>
+          <usedStationCount>13</usedStationCount>
+          <standardError>1.1</standardError>
+          <azimuthalGap>195.0</azimuthalGap>
+          <minimumDistance>5.979</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:04.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>9750.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q945/us/1755894364040#magnitude" catalog:datasource="us" catalog:dataid="us7000q945" catalog:eventsource="us" catalog:eventid="7000q945">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.262</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q945/us/1755894364040</originID>
+        <stationCount>4</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-22T20:26:04.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qjc0&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qjc0">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qjc0/us/1755706140040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qjc0/us/1755706140040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>21 km N of Simav, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:09:00.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qjc0/us/1755706140040" catalog:datasource="us" catalog:dataid="us6000qjc0" catalog:eventsource="us" catalog:eventid="6000qjc0">
+        <time>
+          <value>2025-06-10T10:15:22.561000Z</value>
+        </time>
+        <latitude>
+          <value>39.2844</value>
+        </latitude>
+        <longitude>
+          <value>28.9814</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1878.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>56</usedPhaseCount>
+          <usedStationCount>52</usedStationCount>
+          <standardError>0.43</standardError>
+          <azimuthalGap>72.0</azimuthalGap>
+          <minimumDistance>1.284</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:09:00.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4120.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qjc0/us/1755706140040#magnitude" catalog:datasource="us" catalog:dataid="us6000qjc0" catalog:eventsource="us" catalog:eventid="6000qjc0">
+        <mag>
+          <value>4.2</value>
+          <uncertainty>0.078</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qjc0/us/1755706140040</originID>
+        <stationCount>16</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:09:00.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qj9n&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qj9n">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qj9n/us/1751511883040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qj9n/us/1751511883040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>5 km ENE of Ouranoupolis, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:08:59.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qj9n/us/1751511883040" catalog:datasource="us" catalog:dataid="us6000qj9n" catalog:eventsource="us" catalog:eventid="6000qj9n">
+        <time>
+          <value>2025-06-10T03:04:14.036000Z</value>
+        </time>
+        <latitude>
+          <value>40.3439</value>
+        </latitude>
+        <longitude>
+          <value>24.0525</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1934.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>23</usedPhaseCount>
+          <usedStationCount>22</usedStationCount>
+          <standardError>1.24</standardError>
+          <azimuthalGap>67.0</azimuthalGap>
+          <minimumDistance>1.221</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-03T03:04:43.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5260.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qj9n/us/1751511883040#magnitude" catalog:datasource="us" catalog:dataid="us6000qj9n" catalog:eventsource="us" catalog:eventid="6000qj9n">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.239</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qj9n/us/1751511883040</originID>
+        <stationCount>5</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-03T03:04:43.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qj3h&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qj3h">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qj3h/us/1755706139040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qj3h/us/1755706139040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>101 km SSE of Palekastro, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:08:59.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qj3h/us/1755706139040" catalog:datasource="us" catalog:dataid="us6000qj3h" catalog:eventsource="us" catalog:eventid="6000qj3h">
+        <time>
+          <value>2025-06-09T03:31:35.194000Z</value>
+        </time>
+        <latitude>
+          <value>34.316</value>
+        </latitude>
+        <longitude>
+          <value>26.5407</value>
+        </longitude>
+        <depth>
+          <value>65095.0</value>
+          <uncertainty>11751.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>36</usedPhaseCount>
+          <usedStationCount>36</usedStationCount>
+          <standardError>1.02</standardError>
+          <azimuthalGap>191.0</azimuthalGap>
+          <minimumDistance>2.293</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:59.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>9540.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qj3h/us/1755706139040#magnitude" catalog:datasource="us" catalog:dataid="us6000qj3h" catalog:eventsource="us" catalog:eventid="6000qj3h">
+        <mag>
+          <value>4.0</value>
+          <uncertainty>0.093</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qj3h/us/1755706139040</originID>
+        <stationCount>31</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:59.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qiya&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qiya">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qiya/us/1755706138040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qiya/us/1755706138040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>113 km SSE of Ierápetra, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:08:58.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qiya/us/1755706138040" catalog:datasource="us" catalog:dataid="us6000qiya" catalog:eventsource="us" catalog:eventid="6000qiya">
+        <time>
+          <value>2025-06-08T14:36:26.626000Z</value>
+        </time>
+        <latitude>
+          <value>34.1246</value>
+        </latitude>
+        <longitude>
+          <value>26.3661</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1942.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>39</usedPhaseCount>
+          <usedStationCount>39</usedStationCount>
+          <standardError>0.74</standardError>
+          <azimuthalGap>203.0</azimuthalGap>
+          <minimumDistance>2.532</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:58.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>8830.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qiya/us/1755706138040#magnitude" catalog:datasource="us" catalog:dataid="us6000qiya" catalog:eventsource="us" catalog:eventid="6000qiya">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.137</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qiya/us/1755706138040</originID>
+        <stationCount>17</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:58.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qiqq&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qiqq">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qiqq/us/1755706137040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qiqq/us/1755706137040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>30 km ESE of Astypálaia, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:08:57.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qiqq/us/1755706137040" catalog:datasource="us" catalog:dataid="us6000qiqq" catalog:eventsource="us" catalog:eventid="6000qiqq">
+        <time>
+          <value>2025-06-07T16:09:28.443000Z</value>
+        </time>
+        <latitude>
+          <value>36.4762</value>
+        </latitude>
+        <longitude>
+          <value>26.6801</value>
+        </longitude>
+        <depth>
+          <value>129996.0</value>
+          <uncertainty>7193.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>75</usedPhaseCount>
+          <usedStationCount>70</usedStationCount>
+          <standardError>0.69</standardError>
+          <azimuthalGap>50.0</azimuthalGap>
+          <minimumDistance>1.193</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:57.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6430.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qiqq/us/1755706137040#magnitude" catalog:datasource="us" catalog:dataid="us6000qiqq" catalog:eventsource="us" catalog:eventid="6000qiqq">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.077</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qiqq/us/1755706137040</originID>
+        <stationCount>52</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:57.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlt4&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlt4">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlt4/us/1755706141040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlt4/us/1755706141040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>9 km E of Ouranoupolis, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:09:01.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlt4/us/1755706141040" catalog:datasource="us" catalog:dataid="us6000qlt4" catalog:eventsource="us" catalog:eventid="6000qlt4">
+        <time>
+          <value>2025-06-07T12:53:55.232000Z</value>
+        </time>
+        <latitude>
+          <value>40.3498</value>
+        </latitude>
+        <longitude>
+          <value>24.0918</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1919.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>25</usedPhaseCount>
+          <usedStationCount>23</usedStationCount>
+          <standardError>1.19</standardError>
+          <azimuthalGap>89.0</azimuthalGap>
+          <minimumDistance>1.251</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:09:01.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5630.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlt4/us/1755706141040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlt4" catalog:eventsource="us" catalog:eventid="6000qlt4">
+        <mag>
+          <value>4.0</value>
+          <uncertainty>0.173</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlt4/us/1755706141040</originID>
+        <stationCount>9</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:09:01.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qiq1&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qiq1">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qiq1/us/1755706137040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qiq1/us/1755706137040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>6 km WNW of Karyes, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:08:57.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qiq1/us/1755706137040" catalog:datasource="us" catalog:dataid="us6000qiq1" catalog:eventsource="us" catalog:eventid="6000qiq1">
+        <time>
+          <value>2025-06-07T12:46:20.307000Z</value>
+        </time>
+        <latitude>
+          <value>40.2717</value>
+        </latitude>
+        <longitude>
+          <value>24.1669</value>
+        </longitude>
+        <depth>
+          <value>10093.0</value>
+          <uncertainty>3894.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>96</usedPhaseCount>
+          <usedStationCount>95</usedStationCount>
+          <standardError>0.95</standardError>
+          <azimuthalGap>22.0</azimuthalGap>
+          <minimumDistance>1.296</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:57.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5510.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qiq1/us/1755706137040#magnitude" catalog:datasource="us" catalog:dataid="us6000qiq1" catalog:eventsource="us" catalog:eventid="6000qiq1">
+        <mag>
+          <value>5.4</value>
+          <uncertainty>0.059</uncertainty>
+        </mag>
+        <type>mww</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qiq1/us/1755706137040</originID>
+        <stationCount>28</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:57.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qlh9&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qlh9">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qlh9/us/1755706141040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qlh9/us/1755706141040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>18 km SSW of Behbahān, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:09:01.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlh9/us/1755706141040" catalog:datasource="us" catalog:dataid="us6000qlh9" catalog:eventsource="us" catalog:eventid="6000qlh9">
+        <time>
+          <value>2025-06-06T22:15:04.845000Z</value>
+        </time>
+        <latitude>
+          <value>30.4355</value>
+        </latitude>
+        <longitude>
+          <value>50.1961</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1860.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>94</usedPhaseCount>
+          <usedStationCount>94</usedStationCount>
+          <standardError>0.83</standardError>
+          <azimuthalGap>46.0</azimuthalGap>
+          <minimumDistance>5.875</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:09:01.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>8350.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qlh9/us/1755706141040#magnitude" catalog:datasource="us" catalog:dataid="us6000qlh9" catalog:eventsource="us" catalog:eventid="6000qlh9">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.068</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qlh9/us/1755706141040</originID>
+        <stationCount>62</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:09:01.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qidl&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qidl">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qidl/us/1755706136040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qidl/us/1755706136040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>36 km W of Palaióchora, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:08:56.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qidl/us/1755706136040" catalog:datasource="us" catalog:dataid="us6000qidl" catalog:eventsource="us" catalog:eventid="6000qidl">
+        <time>
+          <value>2025-06-06T09:18:33.886000Z</value>
+        </time>
+        <latitude>
+          <value>35.1749</value>
+        </latitude>
+        <longitude>
+          <value>23.2911</value>
+        </longitude>
+        <depth>
+          <value>44106.0</value>
+          <uncertainty>7556.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>67</usedPhaseCount>
+          <usedStationCount>64</usedStationCount>
+          <standardError>0.61</standardError>
+          <azimuthalGap>76.0</azimuthalGap>
+          <minimumDistance>2.284</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:56.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7820.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qidl/us/1755706136040#magnitude" catalog:datasource="us" catalog:dataid="us6000qidl" catalog:eventsource="us" catalog:eventid="6000qidl">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.077</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qidl/us/1755706136040</originID>
+        <stationCount>48</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:56.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qi2m&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qi2m">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qi2m/us/1755706135040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qi2m/us/1755706135040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>38 km NW of Mýrina, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:08:55.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qi2m/us/1755706135040" catalog:datasource="us" catalog:dataid="us6000qi2m" catalog:eventsource="us" catalog:eventid="6000qi2m">
+        <time>
+          <value>2025-06-05T05:18:38.368000Z</value>
+        </time>
+        <latitude>
+          <value>40.1392</value>
+        </latitude>
+        <longitude>
+          <value>24.7724</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1886.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>45</usedPhaseCount>
+          <usedStationCount>45</usedStationCount>
+          <standardError>0.86</standardError>
+          <azimuthalGap>40.0</azimuthalGap>
+          <minimumDistance>1.751</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:55.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>3200.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qi2m/us/1755706135040#magnitude" catalog:datasource="us" catalog:dataid="us6000qi2m" catalog:eventsource="us" catalog:eventid="6000qi2m">
+        <mag>
+          <value>4.6</value>
+          <uncertainty>0.057</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qi2m/us/1755706135040</originID>
+        <stationCount>30</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:55.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qi29&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qi29">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qi29/us/1755706135040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qi29/us/1755706135040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>52 km SSW of Gazipaşa, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-20T16:08:55.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qi29/us/1755706135040" catalog:datasource="us" catalog:dataid="us6000qi29" catalog:eventsource="us" catalog:eventid="6000qi29">
+        <time>
+          <value>2025-06-05T04:32:32.176000Z</value>
+        </time>
+        <latitude>
+          <value>35.8102</value>
+        </latitude>
+        <longitude>
+          <value>32.1868</value>
+        </longitude>
+        <depth>
+          <value>78055.0</value>
+          <uncertainty>9646.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>66</usedPhaseCount>
+          <usedStationCount>65</usedStationCount>
+          <standardError>0.84</standardError>
+          <azimuthalGap>119.0</azimuthalGap>
+          <minimumDistance>1.262</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:55.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6930.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qi29/us/1755706135040#magnitude" catalog:datasource="us" catalog:dataid="us6000qi29" catalog:eventsource="us" catalog:eventid="6000qi29">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.099</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qi29/us/1755706135040</originID>
+        <stationCount>29</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-20T16:08:55.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qhpu&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qhpu">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qhpu/us/1755381255040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qhpu/us/1755381255040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>6 km ENE of Radwanice, Poland</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:15.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qhpu/us/1755381255040" catalog:datasource="us" catalog:dataid="us6000qhpu" catalog:eventsource="us" catalog:eventid="6000qhpu">
+        <time>
+          <value>2025-06-03T15:55:03.732000Z</value>
+        </time>
+        <latitude>
+          <value>51.5837</value>
+        </latitude>
+        <longitude>
+          <value>16.0414</value>
+        </longitude>
+        <depth>
+          <value>5000.0</value>
+          <uncertainty>1887.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>38</usedPhaseCount>
+          <usedStationCount>36</usedStationCount>
+          <standardError>0.68</standardError>
+          <azimuthalGap>69.0</azimuthalGap>
+          <minimumDistance>1.248</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:15.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4840.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qhpu/us/1755381255040#magnitude" catalog:datasource="us" catalog:dataid="us6000qhpu" catalog:eventsource="us" catalog:eventid="6000qhpu">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.131</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qhpu/us/1755381255040</originID>
+        <stationCount>18</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:15.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qhma&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qhma">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qhma/us/1755381255040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qhma/us/1755381255040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>8 km ESE of Ierápetra, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:15.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qhma/us/1755381255040" catalog:datasource="us" catalog:dataid="us6000qhma" catalog:eventsource="us" catalog:eventid="6000qhma">
+        <time>
+          <value>2025-06-03T11:26:34.214000Z</value>
+        </time>
+        <latitude>
+          <value>34.9737</value>
+        </latitude>
+        <longitude>
+          <value>25.8273</value>
+        </longitude>
+        <depth>
+          <value>26858.0</value>
+          <uncertainty>4182.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>162</usedPhaseCount>
+          <usedStationCount>161</usedStationCount>
+          <standardError>0.51</standardError>
+          <azimuthalGap>31.0</azimuthalGap>
+          <minimumDistance>1.232</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:15.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6220.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qhma/us/1755381255040#magnitude" catalog:datasource="us" catalog:dataid="us6000qhma" catalog:eventsource="us" catalog:eventid="6000qhma">
+        <mag>
+          <value>5.1</value>
+          <uncertainty>0.055</uncertainty>
+        </mag>
+        <type>mww</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qhma/us/1755381255040</originID>
+        <stationCount>32</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:15.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qhiq&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qhiq">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qhiq/us/1755381254040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qhiq/us/1755381254040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>8 km SSW of İçmeler, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-11-06T21:32:55.468000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qhiq/us/1755381254040" catalog:datasource="us" catalog:dataid="us6000qhiq" catalog:eventsource="us" catalog:eventid="6000qhiq">
+        <time>
+          <value>2025-06-02T23:17:28.209000Z</value>
+        </time>
+        <latitude>
+          <value>36.7258</value>
+        </latitude>
+        <longitude>
+          <value>28.1891</value>
+        </longitude>
+        <depth>
+          <value>72000.0</value>
+          <uncertainty>1913.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>142</usedPhaseCount>
+          <usedStationCount>139</usedStationCount>
+          <standardError>0.66</standardError>
+          <azimuthalGap>29.0</azimuthalGap>
+          <minimumDistance>0.514</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:14.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5100.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qhiq/us/1755381254040#magnitude" catalog:datasource="us" catalog:dataid="us6000qhiq" catalog:eventsource="us" catalog:eventid="6000qhiq">
+        <mag>
+          <value>5.8</value>
+          <uncertainty>0.031</uncertainty>
+        </mag>
+        <type>mww</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qhiq/us/1755381254040</originID>
+        <stationCount>103</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:14.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qhcb&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qhcb">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qhcb/us/1755381253040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qhcb/us/1755381253040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>42 km WSW of Borūjen, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qhcb/us/1755381253040" catalog:datasource="us" catalog:dataid="us6000qhcb" catalog:eventsource="us" catalog:eventid="6000qhcb">
+        <time>
+          <value>2025-06-02T03:48:27.259000Z</value>
+        </time>
+        <latitude>
+          <value>31.767</value>
+        </latitude>
+        <longitude>
+          <value>50.9071</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1923.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>53</usedPhaseCount>
+          <usedStationCount>53</usedStationCount>
+          <standardError>0.56</standardError>
+          <azimuthalGap>123.0</azimuthalGap>
+          <minimumDistance>5.495</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>11840.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qhcb/us/1755381253040#magnitude" catalog:datasource="us" catalog:dataid="us6000qhcb" catalog:eventsource="us" catalog:eventid="6000qhcb">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.077</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qhcb/us/1755381253040</originID>
+        <stationCount>49</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qha6&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qha6">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qha6/us/1755381253040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qha6/us/1755381253040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>17 km SSW of Avsallar, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qha6/us/1755381253040" catalog:datasource="us" catalog:dataid="us6000qha6" catalog:eventsource="us" catalog:eventid="6000qha6">
+        <time>
+          <value>2025-06-01T17:31:28.516000Z</value>
+        </time>
+        <latitude>
+          <value>36.489</value>
+        </latitude>
+        <longitude>
+          <value>31.6761</value>
+        </longitude>
+        <depth>
+          <value>39036.0</value>
+          <uncertainty>9221.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>47</usedPhaseCount>
+          <usedStationCount>47</usedStationCount>
+          <standardError>0.86</standardError>
+          <azimuthalGap>104.0</azimuthalGap>
+          <minimumDistance>1.445</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5360.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qha6/us/1755381253040#magnitude" catalog:datasource="us" catalog:dataid="us6000qha6" catalog:eventsource="us" catalog:eventid="6000qha6">
+        <mag>
+          <value>3.8</value>
+          <uncertainty>0.08</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qha6/us/1755381253040</originID>
+        <stationCount>15</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qh9w&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qh9w">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qh9w/us/1755381253040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qh9w/us/1755381253040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>10 km ENE of Crnići, Bosnia and Herzegovina</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qh9w/us/1755381253040" catalog:datasource="us" catalog:dataid="us6000qh9w" catalog:eventsource="us" catalog:eventid="6000qh9w">
+        <time>
+          <value>2025-06-01T16:44:09.160000Z</value>
+        </time>
+        <latitude>
+          <value>43.181</value>
+        </latitude>
+        <longitude>
+          <value>17.9687</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1935.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>49</usedPhaseCount>
+          <usedStationCount>49</usedStationCount>
+          <standardError>0.66</standardError>
+          <azimuthalGap>31.0</azimuthalGap>
+          <minimumDistance>1.212</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>2540.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qh9w/us/1755381253040#magnitude" catalog:datasource="us" catalog:dataid="us6000qh9w" catalog:eventsource="us" catalog:eventid="6000qh9w">
+        <mag>
+          <value>3.7</value>
+          <uncertainty>0.065</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qh9w/us/1755381253040</originID>
+        <stationCount>23</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:13.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qh81&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qh81">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qh81/us/1755381252040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qh81/us/1755381252040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>18 km E of Yayladere, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:12.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qh81/us/1755381252040" catalog:datasource="us" catalog:dataid="us6000qh81" catalog:eventsource="us" catalog:eventid="6000qh81">
+        <time>
+          <value>2025-06-01T09:26:25.747000Z</value>
+        </time>
+        <latitude>
+          <value>39.2265</value>
+        </latitude>
+        <longitude>
+          <value>40.2787</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1316.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>89</usedPhaseCount>
+          <usedStationCount>86</usedStationCount>
+          <standardError>0.99</standardError>
+          <azimuthalGap>55.0</azimuthalGap>
+          <minimumDistance>0.808</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:12.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>3480.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qh81/us/1755381252040#magnitude" catalog:datasource="us" catalog:dataid="us6000qh81" catalog:eventsource="us" catalog:eventid="6000qh81">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.058</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qh81/us/1755381252040</originID>
+        <stationCount>29</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:12.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qh5h&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qh5h">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qh5h/us/1755381252040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qh5h/us/1755381252040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>74 km SE of Tekirova, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:12.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qh5h/us/1755381252040" catalog:datasource="us" catalog:dataid="us6000qh5h" catalog:eventsource="us" catalog:eventid="6000qh5h">
+        <time>
+          <value>2025-05-31T22:19:13.205000Z</value>
+        </time>
+        <latitude>
+          <value>36.0355</value>
+        </latitude>
+        <longitude>
+          <value>31.122</value>
+        </longitude>
+        <depth>
+          <value>65244.0</value>
+          <uncertainty>9382.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>58</usedPhaseCount>
+          <usedStationCount>55</usedStationCount>
+          <standardError>1.03</standardError>
+          <azimuthalGap>139.0</azimuthalGap>
+          <minimumDistance>1.21</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:12.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6010.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qh5h/us/1755381252040#magnitude" catalog:datasource="us" catalog:dataid="us6000qh5h" catalog:eventsource="us" catalog:eventid="6000qh5h">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.095</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qh5h/us/1755381252040</originID>
+        <stationCount>31</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:12.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qgv0&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qgv0">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qgv0/us/1755381251040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qgv0/us/1755381251040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>6 km SE of Arkalochóri, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:11.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qgv0/us/1755381251040" catalog:datasource="us" catalog:dataid="us6000qgv0" catalog:eventsource="us" catalog:eventid="6000qgv0">
+        <time>
+          <value>2025-05-30T12:40:16.642000Z</value>
+        </time>
+        <latitude>
+          <value>35.1068</value>
+        </latitude>
+        <longitude>
+          <value>25.3162</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1806.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>84</usedPhaseCount>
+          <usedStationCount>83</usedStationCount>
+          <standardError>0.7</standardError>
+          <azimuthalGap>93.0</azimuthalGap>
+          <minimumDistance>0.393</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:11.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>3980.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qgv0/us/1755381251040#magnitude" catalog:datasource="us" catalog:dataid="us6000qgv0" catalog:eventsource="us" catalog:eventid="6000qgv0">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.062</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qgv0/us/1755381251040</originID>
+        <stationCount>73</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:11.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qgs4&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qgs4">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qgs4/us/1755381250040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qgs4/us/1755381250040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>122 km NNE of Mīnāb, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:10.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qgs4/us/1755381250040" catalog:datasource="us" catalog:dataid="us6000qgs4" catalog:eventsource="us" catalog:eventid="6000qgs4">
+        <time>
+          <value>2025-05-29T21:49:08.319000Z</value>
+        </time>
+        <latitude>
+          <value>28.1957</value>
+        </latitude>
+        <longitude>
+          <value>57.4037</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1888.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>96</usedPhaseCount>
+          <usedStationCount>96</usedStationCount>
+          <standardError>1.05</standardError>
+          <azimuthalGap>104.0</azimuthalGap>
+          <minimumDistance>3.411</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:10.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>10280.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qgs4/us/1755381250040#magnitude" catalog:datasource="us" catalog:dataid="us6000qgs4" catalog:eventsource="us" catalog:eventid="6000qgs4">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.06</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qgs4/us/1755381250040</originID>
+        <stationCount>79</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:10.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qgpz&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qgpz">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qgpz/us/1755381250040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qgpz/us/1755381250040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>23 km ENE of Yayladere, Turkey</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:10.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qgpz/us/1755381250040" catalog:datasource="us" catalog:dataid="us6000qgpz" catalog:eventsource="us" catalog:eventid="6000qgpz">
+        <time>
+          <value>2025-05-29T17:14:33.928000Z</value>
+        </time>
+        <latitude>
+          <value>39.314</value>
+        </latitude>
+        <longitude>
+          <value>40.3128</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1896.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>57</usedPhaseCount>
+          <usedStationCount>57</usedStationCount>
+          <standardError>0.64</standardError>
+          <azimuthalGap>54.0</azimuthalGap>
+          <minimumDistance>0.717</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:10.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4660.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qgpz/us/1755381250040#magnitude" catalog:datasource="us" catalog:dataid="us6000qgpz" catalog:eventsource="us" catalog:eventid="6000qgpz">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.051</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qgpz/us/1755381250040</originID>
+        <stationCount>37</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:10.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qjvj&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qjvj">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qjvj/us/1755381257040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qjvj/us/1755381257040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>91 km SE of Faya-Largeau, Chad</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:17.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qjvj/us/1755381257040" catalog:datasource="us" catalog:dataid="us6000qjvj" catalog:eventsource="us" catalog:eventid="6000qjvj">
+        <time>
+          <value>2025-05-29T01:32:00.638000Z</value>
+        </time>
+        <latitude>
+          <value>17.2366</value>
+        </latitude>
+        <longitude>
+          <value>19.5868</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>2012.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>24</usedPhaseCount>
+          <usedStationCount>24</usedStationCount>
+          <standardError>0.39</standardError>
+          <azimuthalGap>247.0</azimuthalGap>
+          <minimumDistance>14.318</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:17.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>8410.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qjvj/us/1755381257040#magnitude" catalog:datasource="us" catalog:dataid="us6000qjvj" catalog:eventsource="us" catalog:eventid="6000qjvj">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.126</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qjvj/us/1755381257040</originID>
+        <stationCount>18</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:17.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qgic&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qgic">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qgic/us/1755381249040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qgic/us/1755381249040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>125 km SSE of Kūh Sefīd, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-16T21:54:09.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qgic/us/1755381249040" catalog:datasource="us" catalog:dataid="us6000qgic" catalog:eventsource="us" catalog:eventid="6000qgic">
+        <time>
+          <value>2025-05-28T21:30:01.868000Z</value>
+        </time>
+        <latitude>
+          <value>28.2544</value>
+        </latitude>
+        <longitude>
+          <value>57.3601</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1814.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>233</usedPhaseCount>
+          <usedStationCount>233</usedStationCount>
+          <standardError>0.52</standardError>
+          <azimuthalGap>64.0</azimuthalGap>
+          <minimumDistance>3.454</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:09.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7680.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qgic/us/1755381249040#magnitude" catalog:datasource="us" catalog:dataid="us6000qgic" catalog:eventsource="us" catalog:eventid="6000qgic">
+        <mag>
+          <value>5.0</value>
+          <uncertainty>0.083</uncertainty>
+        </mag>
+        <type>mww</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qgic/us/1755381249040</originID>
+        <stationCount>14</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-16T21:54:09.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qg8n&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qg8n">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qg8n/us/1755098065040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qg8n/us/1755098065040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>14 km NNW of Koróni, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:25.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qg8n/us/1755098065040" catalog:datasource="us" catalog:dataid="us6000qg8n" catalog:eventsource="us" catalog:eventid="6000qg8n">
+        <time>
+          <value>2025-05-27T16:50:39.900000Z</value>
+        </time>
+        <latitude>
+          <value>36.9116</value>
+        </latitude>
+        <longitude>
+          <value>21.8746</value>
+        </longitude>
+        <depth>
+          <value>48428.0</value>
+          <uncertainty>5568.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>155</usedPhaseCount>
+          <usedStationCount>150</usedStationCount>
+          <standardError>0.62</standardError>
+          <azimuthalGap>19.0</azimuthalGap>
+          <minimumDistance>0.27</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:25.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5870.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qg8n/us/1755098065040#magnitude" catalog:datasource="us" catalog:dataid="us6000qg8n" catalog:eventsource="us" catalog:eventid="6000qg8n">
+        <mag>
+          <value>4.5</value>
+          <uncertainty>0.089</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qg8n/us/1755098065040</originID>
+        <stationCount>12</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:25.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qjnl&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="6000qjnl">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us6000qjnl/us/1755098069040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us6000qjnl/us/1755098069040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>25 km SW of Behbahān, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:29.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qjnl/us/1755098069040" catalog:datasource="us" catalog:dataid="us6000qjnl" catalog:eventsource="us" catalog:eventid="6000qjnl">
+        <time>
+          <value>2025-05-27T15:06:55.866000Z</value>
+        </time>
+        <latitude>
+          <value>30.4571</value>
+        </latitude>
+        <longitude>
+          <value>50.029</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1907.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>52</usedPhaseCount>
+          <usedStationCount>52</usedStationCount>
+          <standardError>0.63</standardError>
+          <azimuthalGap>88.0</azimuthalGap>
+          <minimumDistance>5.761</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:29.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6110.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us6000qjnl/us/1755098069040#magnitude" catalog:datasource="us" catalog:dataid="us6000qjnl" catalog:eventsource="us" catalog:eventid="6000qjnl">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.088</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us6000qjnl/us/1755098069040</originID>
+        <stationCount>37</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:29.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q1nh&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q1nh">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q1nh/us/1755098073040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q1nh/us/1755098073040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>12 km WNW of Dehdasht, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:33.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1nh/us/1755098073040" catalog:datasource="us" catalog:dataid="us7000q1nh" catalog:eventsource="us" catalog:eventid="7000q1nh">
+        <time>
+          <value>2025-05-27T00:39:48.252000Z</value>
+        </time>
+        <latitude>
+          <value>30.8218</value>
+        </latitude>
+        <longitude>
+          <value>50.4361</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1791.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>94</usedPhaseCount>
+          <usedStationCount>94</usedStationCount>
+          <standardError>0.79</standardError>
+          <azimuthalGap>46.0</azimuthalGap>
+          <minimumDistance>5.752</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:33.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7110.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1nh/us/1755098073040#magnitude" catalog:datasource="us" catalog:dataid="us7000q1nh" catalog:eventsource="us" catalog:eventid="7000q1nh">
+        <mag>
+          <value>5.1</value>
+          <uncertainty>0.038</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q1nh/us/1755098073040</originID>
+        <stationCount>230</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:33.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q1nc&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q1nc">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q1nc/us/1755098073040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q1nc/us/1755098073040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>13 km S of Antikyra, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:33.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1nc/us/1755098073040" catalog:datasource="us" catalog:dataid="us7000q1nc" catalog:eventsource="us" catalog:eventid="7000q1nc">
+        <time>
+          <value>2025-05-27T00:06:33.433000Z</value>
+        </time>
+        <latitude>
+          <value>38.2597</value>
+        </latitude>
+        <longitude>
+          <value>22.6511</value>
+        </longitude>
+        <depth>
+          <value>23240.0</value>
+          <uncertainty>3893.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>83</usedPhaseCount>
+          <usedStationCount>81</usedStationCount>
+          <standardError>0.51</standardError>
+          <azimuthalGap>50.0</azimuthalGap>
+          <minimumDistance>1.223</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:33.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5070.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1nc/us/1755098073040#magnitude" catalog:datasource="us" catalog:dataid="us7000q1nc" catalog:eventsource="us" catalog:eventid="7000q1nc">
+        <mag>
+          <value>5.0</value>
+          <uncertainty>0.051</uncertainty>
+        </mag>
+        <type>mww</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q1nc/us/1755098073040</originID>
+        <stationCount>37</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:33.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q1ga&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q1ga">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q1ga/us/1755098072040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q1ga/us/1755098072040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>18 km SE of Ierápetra, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1ga/us/1755098072040" catalog:datasource="us" catalog:dataid="us7000q1ga" catalog:eventsource="us" catalog:eventid="7000q1ga">
+        <time>
+          <value>2025-05-25T22:49:16.697000Z</value>
+        </time>
+        <latitude>
+          <value>34.8895</value>
+        </latitude>
+        <longitude>
+          <value>25.8818</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1908.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>36</usedPhaseCount>
+          <usedStationCount>35</usedStationCount>
+          <standardError>0.65</standardError>
+          <azimuthalGap>113.0</azimuthalGap>
+          <minimumDistance>0.905</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>6420.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1ga/us/1755098072040#magnitude" catalog:datasource="us" catalog:dataid="us7000q1ga" catalog:eventsource="us" catalog:eventid="7000q1ga">
+        <mag>
+          <value>3.9</value>
+          <uncertainty>0.121</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q1ga/us/1755098072040</originID>
+        <stationCount>18</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q1fl&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q1fl">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q1fl/us/1755098072040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q1fl/us/1755098072040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>2 km ENE of Makrísia, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1fl/us/1755098072040" catalog:datasource="us" catalog:dataid="us7000q1fl" catalog:eventsource="us" catalog:eventid="7000q1fl">
+        <time>
+          <value>2025-05-25T18:59:53.287000Z</value>
+        </time>
+        <latitude>
+          <value>37.6199</value>
+        </latitude>
+        <longitude>
+          <value>21.6277</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1908.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>40</usedPhaseCount>
+          <usedStationCount>40</usedStationCount>
+          <standardError>0.8</standardError>
+          <azimuthalGap>88.0</azimuthalGap>
+          <minimumDistance>0.5</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5430.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1fl/us/1755098072040#magnitude" catalog:datasource="us" catalog:dataid="us7000q1fl" catalog:eventsource="us" catalog:eventid="7000q1fl">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.129</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q1fl/us/1755098072040</originID>
+        <stationCount>17</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q1b1&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q1b1">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q1b1/us/1755098072040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q1b1/us/1755098072040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>90 km SSE of Faya-Largeau, Chad</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1b1/us/1755098072040" catalog:datasource="us" catalog:dataid="us7000q1b1" catalog:eventsource="us" catalog:eventid="7000q1b1">
+        <time>
+          <value>2025-05-24T21:23:59.830000Z</value>
+        </time>
+        <latitude>
+          <value>17.2051</value>
+        </latitude>
+        <longitude>
+          <value>19.5011</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1931.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>55</usedPhaseCount>
+          <usedStationCount>55</usedStationCount>
+          <standardError>0.85</standardError>
+          <azimuthalGap>79.0</azimuthalGap>
+          <minimumDistance>14.257</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>10960.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q1b1/us/1755098072040#magnitude" catalog:datasource="us" catalog:dataid="us7000q1b1" catalog:eventsource="us" catalog:eventid="7000q1b1">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.076</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q1b1/us/1755098072040</originID>
+        <stationCount>50</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:32.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q19d&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q19d">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q19d/us/1755098071040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q19d/us/1755098071040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>13 km ESE of Shūshtar, Iran</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:31.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q19d/us/1755098071040" catalog:datasource="us" catalog:dataid="us7000q19d" catalog:eventsource="us" catalog:eventid="7000q19d">
+        <time>
+          <value>2025-05-24T09:10:58.060000Z</value>
+        </time>
+        <latitude>
+          <value>32.0073</value>
+        </latitude>
+        <longitude>
+          <value>48.9837</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1873.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>96</usedPhaseCount>
+          <usedStationCount>95</usedStationCount>
+          <standardError>1.06</standardError>
+          <azimuthalGap>66.0</azimuthalGap>
+          <minimumDistance>4.039</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:31.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>8540.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q19d/us/1755098071040#magnitude" catalog:datasource="us" catalog:dataid="us7000q19d" catalog:eventsource="us" catalog:eventid="7000q19d">
+        <mag>
+          <value>4.7</value>
+          <uncertainty>0.056</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q19d/us/1755098071040</originID>
+        <stationCount>98</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:31.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q11t&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q11t">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q11t/us/1755098071040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q11t/us/1755098071040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>26 km W of Oulmes, Morocco</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:31.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q11t/us/1755098071040" catalog:datasource="us" catalog:dataid="us7000q11t" catalog:eventsource="us" catalog:eventid="7000q11t">
+        <time>
+          <value>2025-05-23T11:16:40.499000Z</value>
+        </time>
+        <latitude>
+          <value>33.4409</value>
+        </latitude>
+        <longitude>
+          <value>-6.2869</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1927.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>24</usedPhaseCount>
+          <usedStationCount>21</usedStationCount>
+          <standardError>1.0</standardError>
+          <azimuthalGap>84.0</azimuthalGap>
+          <minimumDistance>0.953</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:31.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4950.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q11t/us/1755098071040#magnitude" catalog:datasource="us" catalog:dataid="us7000q11t" catalog:eventsource="us" catalog:eventid="7000q11t">
+        <mag>
+          <value>3.8</value>
+          <uncertainty>0.208</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q11t/us/1755098071040</originID>
+        <stationCount>6</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:31.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q0z4&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q0z4">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q0z4/us/1755098070040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q0z4/us/1755098070040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>12 km WNW of Igalo, Montenegro</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:30.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q0z4/us/1755098070040" catalog:datasource="us" catalog:dataid="us7000q0z4" catalog:eventsource="us" catalog:eventid="7000q0z4">
+        <time>
+          <value>2025-05-22T22:52:00.363000Z</value>
+        </time>
+        <latitude>
+          <value>42.5041</value>
+        </latitude>
+        <longitude>
+          <value>18.3603</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1927.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>34</usedPhaseCount>
+          <usedStationCount>33</usedStationCount>
+          <standardError>0.82</standardError>
+          <azimuthalGap>42.0</azimuthalGap>
+          <minimumDistance>0.67</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:30.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>2140.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q0z4/us/1755098070040#magnitude" catalog:datasource="us" catalog:dataid="us7000q0z4" catalog:eventsource="us" catalog:eventid="7000q0z4">
+        <mag>
+          <value>4.0</value>
+          <uncertainty>0.123</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q0z4/us/1755098070040</originID>
+        <stationCount>18</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:30.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q0pq&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q0pq">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q0pq/us/1755098070040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q0pq/us/1755098070040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>66 km SE of Emporeío, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-08-13T15:14:30.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q0pq/us/1755098070040" catalog:datasource="us" catalog:dataid="us7000q0pq" catalog:eventsource="us" catalog:eventid="7000q0pq">
+        <time>
+          <value>2025-05-22T03:19:35.518000Z</value>
+        </time>
+        <latitude>
+          <value>35.8915</value>
+        </latitude>
+        <longitude>
+          <value>25.9159</value>
+        </longitude>
+        <depth>
+          <value>64000.0</value>
+          <uncertainty>1907.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>170</usedPhaseCount>
+          <usedStationCount>168</usedStationCount>
+          <standardError>0.78</standardError>
+          <azimuthalGap>35.0</azimuthalGap>
+          <minimumDistance>1.03</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:30.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5760.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q0pq/us/1755098070040#magnitude" catalog:datasource="us" catalog:dataid="us7000q0pq" catalog:eventsource="us" catalog:eventid="7000q0pq">
+        <mag>
+          <value>6.2</value>
+          <uncertainty>0.036</uncertainty>
+        </mag>
+        <type>mww</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q0pq/us/1755098070040</originID>
+        <stationCount>75</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-08-13T15:14:30.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q0g6&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q0g6">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q0g6/us/1753463180040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q0g6/us/1753463180040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>2 km NE of Besenello, Italy</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-07-25T17:06:20.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q0g6/us/1753463180040" catalog:datasource="us" catalog:dataid="us7000q0g6" catalog:eventsource="us" catalog:eventid="7000q0g6">
+        <time>
+          <value>2025-05-20T22:37:03.310000Z</value>
+        </time>
+        <latitude>
+          <value>45.9604</value>
+        </latitude>
+        <longitude>
+          <value>11.135</value>
+        </longitude>
+        <depth>
+          <value>11615.0</value>
+          <uncertainty>5934.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>30</usedPhaseCount>
+          <usedStationCount>25</usedStationCount>
+          <standardError>0.6</standardError>
+          <azimuthalGap>79.0</azimuthalGap>
+          <minimumDistance>0.369</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:20.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>2280.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q0g6/us/1753463180040#magnitude" catalog:datasource="us" catalog:dataid="us7000q0g6" catalog:eventsource="us" catalog:eventid="7000q0g6">
+        <mag>
+          <value>2.7</value>
+          <uncertainty>0.057</uncertainty>
+        </mag>
+        <type>ml</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q0g6/us/1753463180040</originID>
+        <stationCount>40</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:20.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q0g3&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q0g3">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q0g3/us/1753463180040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q0g3/us/1753463180040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>11 km ESE of Zacháro, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-07-25T17:06:20.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q0g3/us/1753463180040" catalog:datasource="us" catalog:dataid="us7000q0g3" catalog:eventsource="us" catalog:eventid="7000q0g3">
+        <time>
+          <value>2025-05-20T22:05:59.311000Z</value>
+        </time>
+        <latitude>
+          <value>37.4578</value>
+        </latitude>
+        <longitude>
+          <value>21.7777</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1904.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>25</usedPhaseCount>
+          <usedStationCount>24</usedStationCount>
+          <standardError>0.52</standardError>
+          <azimuthalGap>127.0</azimuthalGap>
+          <minimumDistance>0.302</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:20.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4690.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q0g3/us/1753463180040#magnitude" catalog:datasource="us" catalog:dataid="us7000q0g3" catalog:eventsource="us" catalog:eventid="7000q0g3">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.154</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q0g3/us/1753463180040</originID>
+        <stationCount>12</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:20.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q03g&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q03g">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q03g/us/1753463179040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q03g/us/1753463179040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>4 km NE of Lubin, Poland</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-07-25T17:06:19.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q03g/us/1753463179040" catalog:datasource="us" catalog:dataid="us7000q03g" catalog:eventsource="us" catalog:eventid="7000q03g">
+        <time>
+          <value>2025-05-19T03:46:56.911000Z</value>
+        </time>
+        <latitude>
+          <value>51.4287</value>
+        </latitude>
+        <longitude>
+          <value>16.2499</value>
+        </longitude>
+        <depth>
+          <value>8405.0</value>
+          <uncertainty>4589.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>33</usedPhaseCount>
+          <usedStationCount>32</usedStationCount>
+          <standardError>0.59</standardError>
+          <azimuthalGap>53.0</azimuthalGap>
+          <minimumDistance>1.081</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:19.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5070.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q03g/us/1753463179040#magnitude" catalog:datasource="us" catalog:dataid="us7000q03g" catalog:eventsource="us" catalog:eventid="7000q03g">
+        <mag>
+          <value>4.2</value>
+          <uncertainty>0.146</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q03g/us/1753463179040</originID>
+        <stationCount>13</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:19.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000q02x&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000q02x">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000q02x/us/1753463179040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000q02x/us/1753463179040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>5 km ESE of Mantoúdi, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-07-25T17:06:19.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q02x/us/1753463179040" catalog:datasource="us" catalog:dataid="us7000q02x" catalog:eventsource="us" catalog:eventid="7000q02x">
+        <time>
+          <value>2025-05-19T00:23:33.691000Z</value>
+        </time>
+        <latitude>
+          <value>38.7747</value>
+        </latitude>
+        <longitude>
+          <value>23.5303</value>
+        </longitude>
+        <depth>
+          <value>21569.0</value>
+          <uncertainty>3836.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>46</usedPhaseCount>
+          <usedStationCount>44</usedStationCount>
+          <standardError>0.82</standardError>
+          <azimuthalGap>38.0</azimuthalGap>
+          <minimumDistance>1.552</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:19.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4770.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000q02x/us/1753463179040#magnitude" catalog:datasource="us" catalog:dataid="us7000q02x" catalog:eventsource="us" catalog:eventid="7000q02x">
+        <mag>
+          <value>4.6</value>
+          <uncertainty>0.063</uncertainty>
+        </mag>
+        <type>mwr</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000q02x/us/1753463179040</originID>
+        <stationCount>24</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:19.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pzze&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000pzze">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000pzze/us/1753463178040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000pzze/us/1753463178040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>7 km ESE of Lárdos, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000pzze/us/1753463178040" catalog:datasource="us" catalog:dataid="us7000pzze" catalog:eventsource="us" catalog:eventid="7000pzze">
+        <time>
+          <value>2025-05-18T07:29:53.621000Z</value>
+        </time>
+        <latitude>
+          <value>36.0794</value>
+        </latitude>
+        <longitude>
+          <value>28.0912</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1860.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>26</usedPhaseCount>
+          <usedStationCount>25</usedStationCount>
+          <standardError>0.61</standardError>
+          <azimuthalGap>150.0</azimuthalGap>
+          <minimumDistance>0.136</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4270.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000pzze/us/1753463178040#magnitude" catalog:datasource="us" catalog:dataid="us7000pzze" catalog:eventsource="us" catalog:eventid="7000pzze">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.114</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000pzze/us/1753463178040</originID>
+        <stationCount>21</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pzzb&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000pzzb">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000pzzb/us/1753463178040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000pzzb/us/1753463178040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>6 km ENE of Prokópi, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000pzzb/us/1753463178040" catalog:datasource="us" catalog:dataid="us7000pzzb" catalog:eventsource="us" catalog:eventid="7000pzzb">
+        <time>
+          <value>2025-05-18T06:56:45.431000Z</value>
+        </time>
+        <latitude>
+          <value>38.7566</value>
+        </latitude>
+        <longitude>
+          <value>23.5556</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1890.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>40</usedPhaseCount>
+          <usedStationCount>40</usedStationCount>
+          <standardError>0.85</standardError>
+          <azimuthalGap>41.0</azimuthalGap>
+          <minimumDistance>1.578</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>5460.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000pzzb/us/1753463178040#magnitude" catalog:datasource="us" catalog:dataid="us7000pzzb" catalog:eventsource="us" catalog:eventid="7000pzzb">
+        <mag>
+          <value>4.4</value>
+          <uncertainty>0.095</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000pzzb/us/1753463178040</originID>
+        <stationCount>32</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pzx1&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000pzx1">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000pzx1/us/1753463178040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000pzx1/us/1753463178040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>9 km E of Prokópi, Greece</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000pzx1/us/1753463178040" catalog:datasource="us" catalog:dataid="us7000pzx1" catalog:eventsource="us" catalog:eventid="7000pzx1">
+        <time>
+          <value>2025-05-17T23:52:04.632000Z</value>
+        </time>
+        <latitude>
+          <value>38.736</value>
+        </latitude>
+        <longitude>
+          <value>23.6024</value>
+        </longitude>
+        <depth>
+          <value>10000.0</value>
+          <uncertainty>1881.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>28</usedPhaseCount>
+          <usedStationCount>26</usedStationCount>
+          <standardError>0.89</standardError>
+          <azimuthalGap>45.0</azimuthalGap>
+          <minimumDistance>1.615</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>4600.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000pzx1/us/1753463178040#magnitude" catalog:datasource="us" catalog:dataid="us7000pzx1" catalog:eventsource="us" catalog:eventid="7000pzx1">
+        <mag>
+          <value>4.3</value>
+          <uncertainty>0.129</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000pzx1/us/1753463178040</originID>
+        <stationCount>17</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:18.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+    <event publicID="quakeml:earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pzrh&amp;format=quakeml" catalog:datasource="us" catalog:eventsource="us" catalog:eventid="7000pzrh">
+      <preferredOriginID>quakeml:earthquake.usgs.gov/product/origin/us7000pzrh/us/1753463177040</preferredOriginID>
+      <preferredMagnitudeID>quakeml:earthquake.usgs.gov/product/origin/us7000pzrh/us/1753463177040#magnitude</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>13 km NNW of Gura Teghii, Romania</text>
+        <type>earthquake name</type>
+      </description>
+      <creationInfo>
+        <agencyID>us</agencyID>
+        <creationTime>2025-07-25T17:06:17.040000Z</creationTime>
+      </creationInfo>
+      <origin publicID="quakeml:earthquake.usgs.gov/product/origin/us7000pzrh/us/1753463177040" catalog:datasource="us" catalog:dataid="us7000pzrh" catalog:eventsource="us" catalog:eventid="7000pzrh">
+        <time>
+          <value>2025-05-16T21:59:15.464000Z</value>
+        </time>
+        <latitude>
+          <value>45.6032</value>
+        </latitude>
+        <longitude>
+          <value>26.3657</value>
+        </longitude>
+        <depth>
+          <value>136431.0</value>
+          <uncertainty>6332.0</uncertainty>
+        </depth>
+        <quality>
+          <usedPhaseCount>43</usedPhaseCount>
+          <usedStationCount>42</usedStationCount>
+          <standardError>1.22</standardError>
+          <azimuthalGap>51.0</azimuthalGap>
+          <minimumDistance>0.316</minimumDistance>
+        </quality>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:17.040000Z</creationTime>
+        </creationInfo>
+        <originUncertainty>
+          <preferredDescription>horizontal uncertainty</preferredDescription>
+          <horizontalUncertainty>7380.0</horizontalUncertainty>
+        </originUncertainty>
+      </origin>
+      <magnitude publicID="quakeml:earthquake.usgs.gov/product/origin/us7000pzrh/us/1753463177040#magnitude" catalog:datasource="us" catalog:dataid="us7000pzrh" catalog:eventsource="us" catalog:eventid="7000pzrh">
+        <mag>
+          <value>4.1</value>
+          <uncertainty>0.131</uncertainty>
+        </mag>
+        <type>mb</type>
+        <originID>quakeml:earthquake.usgs.gov/product/origin/us7000pzrh/us/1753463177040</originID>
+        <stationCount>17</stationCount>
+        <evaluationMode>manual</evaluationMode>
+        <creationInfo>
+          <agencyID>us</agencyID>
+          <creationTime>2025-07-25T17:06:17.040000Z</creationTime>
+        </creationInfo>
+      </magnitude>
+    </event>
+  </eventParameters>
+</q:quakeml>
