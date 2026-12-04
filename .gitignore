@@ -2,9 +2,7 @@
 *.npy
 *.npz
 *.mseed
-data/
 .ipynb_checkpoints/
 __pycache__/
 wd/
-*.h5
 junk.sh
